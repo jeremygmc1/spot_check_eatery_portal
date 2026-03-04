@@ -1,0 +1,42 @@
+[
+    {
+        "id": "550e8400-e29b-41d4-a716-446655440000",
+        "license_no": "ABC810",
+        "employee_id": "E0001",
+        "note": "test note 1",
+        "created_at": "2026-01-28T14:30:00",
+        "updated_at": "2026-01-28T14:30:00"
+    },
+    {
+        "id": "98eb8e98-aa65-4005-ad6b-5062e4adace3",
+        "license_no": "ABC810",
+        "employee_id": "E0001",
+        "note": "test",
+        "created_at": "2026-02-01T11:24:59.516367",
+        "updated_at": "2026-02-01T11:24:59.516376"
+    },
+    {
+        "id": "a4f534e0-ed33-4e61-bc44-4e1197ba6833",
+        "license_no": "ABC810",
+        "employee_id": "E0001",
+        "note": "test 3",
+        "created_at": "2026-02-01T11:40:08.305562",
+        "updated_at": "2026-02-01T11:40:08.305570"
+    },
+    {
+        "id": "5340ba42-2647-4de9-a48e-08623ff900de",
+        "license_no": "ABC810",
+        "employee_id": "E0001",
+        "note": "test 4",
+        "created_at": "2026-02-01T11:52:46.947775",
+        "updated_at": "2026-02-01T11:52:46.947782"
+    },
+    {
+        "id": "ce2002e5-7f28-46a6-8437-7d6e6d4d80b6",
+        "license_no": "DEF931",
+        "employee_id": "E0001",
+        "note": "test 1",
+        "created_at": "2026-02-01T11:53:21.138822",
+        "updated_at": "2026-02-01T11:53:21.138839"
+    }
+]
